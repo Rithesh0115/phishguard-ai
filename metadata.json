@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard AI",
+  "description": "AI-Powered Phishing Detection & Security Analysis Tool",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
